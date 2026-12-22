@@ -1,0 +1,483 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eco Hero | Save Our Planet</title>
+    <link rel="stylesheet" href="eco.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="logo">🌱 ECO<span>HERO</span></div>
+
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#missions">Missions</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <a href="#missions" class="nav-button">Play Now</a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-content">
+          <p class="tagline">🌍 SMALL ACTIONS. BIG IMPACT.</p>
+
+          <h1>
+            Be the Hero<br />
+            <span>Our Planet</span><br />
+            Needs.
+          </h1>
+
+          <p class="description">
+            The world needs your help! Take on exciting environmental
+            challenges, make smarter choices and discover how you can change the
+            world.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#missions" class="primary-button">
+              Start Your Mission →
+            </a>
+
+            <a href="#about" class="secondary-button"> Learn More </a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <h3>03</h3>
+              <p>Game Missions</p>
+            </div>
+
+            <div>
+              <h3>01</h3>
+              <p>Planet to Save</p>
+            </div>
+
+            <div>
+              <h3>∞</h3>
+              <p>Possibilities</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-image">
+          <div class="earth">🌍</div>
+          <div class="floating-leaf leaf-one">🍃</div>
+          <div class="floating-leaf leaf-two">🌿</div>
+          <div class="floating-leaf leaf-three">✨</div>
+
+          <div class="earth-message">
+            <span>YOUR MISSION</span>
+            <h3>Protect Our Future</h3>
+            <p>Every choice matters.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="missions" id="missions">
+        <div class="section-heading">
+          <p class="tagline">🎯 CHOOSE YOUR CHALLENGE</p>
+
+          <h2>Ready for Your <span>Mission?</span></h2>
+
+          <p>
+            Every mission you complete brings us one step closer to a healthier
+            planet.
+          </p>
+        </div>
+
+        <div class="mission-container">
+          <!-- MISSION ONE -->
+          <div class="mission-card">
+            <div class="mission-icon waste-icon">♻️</div>
+
+            <span class="mission-level">LEVEL 01 · BEGINNER</span>
+
+            <h3>Waste Detective</h3>
+
+            <p>
+              Can you identify recyclable materials and sort waste into the
+              correct bins?
+            </p>
+
+            <div class="mission-info">
+              <span>🧩 5 Challenges</span>
+              <span>⭐ 100 Points</span>
+            </div>
+
+            <a href="#waste-game" class="mission-button"> Start Mission → </a>
+          </div>
+
+          <!-- MISSION TWO -->
+          <div class="mission-card">
+            <div class="mission-icon water-icon">💧</div>
+
+            <span class="mission-level">LEVEL 02 · INTERMEDIATE</span>
+
+            <h3>Water Guardian</h3>
+
+            <p>
+              Discover how pollution affects our water and learn how to protect
+              it.
+            </p>
+
+            <div class="mission-info">
+              <span>🧩 5 Challenges</span>
+              <span>⭐ 150 Points</span>
+            </div>
+
+            <a href="#water-game" class="mission-button"> Start Mission → </a>
+          </div>
+
+          <!-- MISSION THREE -->
+          <div class="mission-card">
+            <div class="mission-icon tree-icon">🌳</div>
+
+            <span class="mission-level">LEVEL 03 · ADVANCED</span>
+
+            <h3>Green City Builder</h3>
+
+            <p>
+              Learn how trees, clean energy and sustainable cities create a
+              better future.
+            </p>
+
+            <div class="mission-info">
+              <span>🧩 5 Challenges</span>
+              <span>⭐ 200 Points</span>
+            </div>
+
+            <a href="#tree-game" class="mission-button"> Start Mission → </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- WASTE DETECTIVE GAME -->
+      <section class="game-section" id="waste-game">
+        <div class="game-heading">
+          <p class="tagline">♻️ MISSION 01</p>
+          <h2>Waste <span>Detective</span></h2>
+          <p>Can you identify the correct recycling category?</p>
+        </div>
+
+        <div class="game-board">
+          <div class="game-top">
+            <span>🕵️ YOUR CHALLENGE</span>
+            <span>LEVEL 01</span>
+          </div>
+
+          <div class="question-area">
+            <div class="question-emoji">🥤</div>
+
+            <h3>Where does a plastic bottle belong?</h3>
+
+            <p>Choose the correct category below.</p>
+          </div>
+
+          <div class="answer-options">
+            <a href="#correct-answer" class="answer-option">
+              <span>♻️</span>
+              <strong>Recyclable</strong>
+            </a>
+
+            <a href="#wrong-answer" class="answer-option">
+              <span>🗑️</span>
+              <strong>General Waste</strong>
+            </a>
+
+            <a href="#wrong-answer" class="answer-option">
+              <span>🍂</span>
+              <strong>Organic Waste</strong>
+            </a>
+          </div>
+
+          <div class="game-footer">
+            <span>💡 TIP: Check whether the material can be reused.</span>
+            <span>QUESTION 1 OF 5</span>
+          </div>
+        </div>
+
+        <div class="feedback-area" id="correct-answer">
+          <h3>🎉 Excellent, Eco Hero!</h3>
+          <p>
+            Plastic bottles can often be recycled. Empty and rinse them first,
+            and check local recycling rules.
+          </p>
+          <a href="#missions">Back to Missions</a>
+        </div>
+
+        <div class="feedback-area wrong-feedback" id="wrong-answer">
+          <h3>🌱 Good Try!</h3>
+          <p>
+            That's not the best answer. Plastic bottles are commonly recyclable.
+            Try another challenge!
+          </p>
+          <a href="#waste-game">Try Again</a>
+        </div>
+      </section>
+
+      <!-- WATER GUARDIAN GAME -->
+      <section class="game-section water-game" id="water-game">
+        <div class="game-heading">
+          <p class="tagline">💧 MISSION 02</p>
+          <h2>Water <span>Guardian</span></h2>
+          <p>Protect our water. Protect our future.</p>
+        </div>
+
+        <div class="game-board">
+          <div class="game-top">
+            <span>💧 YOUR CHALLENGE</span>
+            <span>LEVEL 02</span>
+          </div>
+
+          <div class="question-area">
+            <div class="question-emoji">🚰</div>
+
+            <h3>How can you help save clean water?</h3>
+
+            <p>Choose the most responsible action.</p>
+          </div>
+
+          <div class="answer-options">
+            <a href="#water-correct" class="answer-option">
+              <span>🔧</span>
+              <strong>Fix leaking taps</strong>
+            </a>
+
+            <a href="#water-wrong" class="answer-option">
+              <span>🚿</span>
+              <strong>Leave taps running</strong>
+            </a>
+
+            <a href="#water-wrong" class="answer-option">
+              <span>🗑️</span>
+              <strong>Dump waste in rivers</strong>
+            </a>
+          </div>
+
+          <div class="game-footer">
+            <span>💡 TIP: Every drop of clean water matters.</span>
+            <span>QUESTION 1 OF 5</span>
+          </div>
+        </div>
+
+        <div class="feedback-area" id="water-correct">
+          <h3>🎉 Fantastic, Water Guardian!</h3>
+
+          <p>
+            Fixing leaking taps prevents unnecessary water loss. Small actions
+            can make a big difference.
+          </p>
+
+          <a href="#missions">Back to Missions</a>
+        </div>
+
+        <div class="feedback-area wrong-feedback" id="water-wrong">
+          <h3>💧 Not Quite!</h3>
+
+          <p>
+            Think about actions that conserve water and prevent pollution. Try
+            again!
+          </p>
+
+          <a href="#water-game">Try Again</a>
+        </div>
+      </section>
+
+      <!-- GREEN CITY BUILDER GAME -->
+      <section class="game-section city-game" id="tree-game">
+        <div class="game-heading">
+          <p class="tagline">🌳 MISSION 03</p>
+          <h2>Green City <span>Builder</span></h2>
+          <p>Build a better city. Create a brighter future.</p>
+        </div>
+
+        <div class="game-board">
+          <div class="game-top">
+            <span>🌳 YOUR CHALLENGE</span>
+            <span>LEVEL 03</span>
+          </div>
+
+          <div class="question-area">
+            <div class="question-emoji">🏙️</div>
+
+            <h3>What makes a city more environmentally friendly?</h3>
+
+            <p>Choose the best solution for a greener community.</p>
+          </div>
+
+          <div class="answer-options">
+            <a href="#city-correct" class="answer-option">
+              <span>🌳</span>
+              <strong>Plant more trees</strong>
+            </a>
+
+            <a href="#city-wrong" class="answer-option">
+              <span>🏭</span>
+              <strong>Increase air pollution</strong>
+            </a>
+
+            <a href="#city-wrong" class="answer-option">
+              <span>🚗</span>
+              <strong>Encourage unnecessary driving</strong>
+            </a>
+          </div>
+
+          <div class="game-footer">
+            <span>💡 TIP: Think about clean air and green spaces.</span>
+            <span>QUESTION 1 OF 5</span>
+          </div>
+        </div>
+
+        <div class="feedback-area" id="city-correct">
+          <h3>🎉 Amazing, City Builder!</h3>
+
+          <p>
+            Trees provide shade, absorb carbon dioxide, support wildlife and
+            help improve urban environments.
+          </p>
+
+          <a href="#missions">Back to Missions</a>
+        </div>
+
+        <div class="feedback-area wrong-feedback" id="city-wrong">
+          <h3>🌱 Not Quite!</h3>
+
+          <p>
+            Think about what makes neighbourhoods healthier, cleaner and more
+            sustainable.
+          </p>
+
+          <a href="#tree-game">Try Again</a>
+        </div>
+      </section>
+
+      <!-- ECO HERO IMPACT SECTION -->
+      <section class="impact-section" id="about">
+        <div class="impact-heading">
+          <p class="tagline">🌍 BEYOND THE GAME</p>
+          <h2>Small Actions. <span>Real Impact.</span></h2>
+          <p>
+            Being an Eco Hero doesn't end when the game ends. Take what you've
+            learned into your community.
+          </p>
+        </div>
+
+        <!-- ENVIRONMENTAL FACTS -->
+        <div class="fact-container">
+          <div class="fact-card">
+            <div class="fact-icon">💧</div>
+            <h3>Save Water</h3>
+            <p>
+              Turn off taps while brushing your teeth to avoid wasting clean
+              water.
+            </p>
+          </div>
+
+          <div class="fact-card">
+            <div class="fact-icon">♻️</div>
+            <h3>Reduce Waste</h3>
+            <p>
+              Reuse bags and containers instead of throwing away items
+              unnecessarily.
+            </p>
+          </div>
+
+          <div class="fact-card">
+            <div class="fact-icon">🌳</div>
+            <h3>Protect Trees</h3>
+            <p>
+              Plant and care for trees to support greener and healthier
+              communities.
+            </p>
+          </div>
+        </div>
+
+        <!-- DAILY CHALLENGE -->
+        <div class="daily-challenge">
+          <div class="challenge-content">
+            <span>🔥 YOUR DAILY CHALLENGE</span>
+
+            <h2>Make a Difference Today!</h2>
+
+            <p>
+              Pick up litter in a safe public area, use a reusable bottle or
+              teach someone how to conserve water.
+            </p>
+
+            <a href="#hero-achievement"> I'm Ready to Make a Difference → </a>
+          </div>
+
+          <div class="challenge-emoji">🌱</div>
+        </div>
+
+        <!-- ACHIEVEMENT -->
+        <div class="achievement" id="hero-achievement">
+          <div class="achievement-icon">🏆</div>
+
+          <p>YOUR JOURNEY MATTERS</p>
+
+          <h2>Every Hero Starts With One Action.</h2>
+
+          <p>
+            You have explored environmental challenges. Now take your knowledge
+            into the real world and inspire others to do the same.
+          </p>
+
+          <a href="#home">Explore Again ↑</a>
+        </div>
+      </section>
+    </main>
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <div class="footer-main">
+
+        <div class="footer-brand">
+            <h2>🌱 ECO<span>HERO</span></h2>
+
+            <p>
+                Empowering people to make better choices
+                for a cleaner, greener and healthier planet.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Explore</h3>
+            <a href="#home">Home</a>
+            <a href="#missions">Missions</a>
+            <a href="#waste-game">Waste Detective</a>
+            <a href="#water-game">Water Guardian</a>
+            <a href="#tree-game">Green City Builder</a>
+        </div>
+
+        <div class="footer-links">
+            <h3>Our Purpose</h3>
+            <a href="#about">About Eco Hero</a>
+            <a href="#about">Environmental Facts</a>
+            <a href="#hero-achievement">Take Action</a>
+        </div>
+
+        <div class="footer-message">
+            <div class="footer-planet">🌍</div>
+            <h3>There is no Planet B.</h3>
+            <p>Let's protect the only home we have.</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>© 2026 ECO HERO. All rights reserved.</p>
+
+        <p>Designed & Built with 💚 by <strong>Blynx Dev Studio</strong></p>
+
+    </div>
+
+</footer>
+
+  </body>
+</html>
